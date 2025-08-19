@@ -1,0 +1,49 @@
+header {
+    padding: 50px;
+    background-color: rgb(200, 191, 180);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.btn{
+    background: #0cb8d2;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: violet;
+    border-radius: 5px
+}
+.ingredients{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.ingredient-item{
+    width: 150px;
+    text-align: center;
+
+}
+.ingredient-item img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+h2{
+    font-size: 24px;
+    color: #ff6600;
+    text-align: center;
+    margin-bottom: 20px;
+}
+body{
+    background: linear-gradient(to right,#fff3e0,#ffe0b2);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ingredient-item img:hover{
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+h1{
+    font-size: 24px;
+    color: #d31bd6;
+    text-align: center;
+    margin-bottom: 20px;
+}

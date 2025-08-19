@@ -1,0 +1,45 @@
+<html>
+<head>
+   <style>
+     body{
+	    display: flex;
+		justify-content: center;
+		align-items: center;
+		height: 100vh;
+		background: skyblue;
+		}
+		.rainbow-button{
+		background: linear-gradient(70deg,red,orange,yellow,green,blue,indigo,violet);
+		color: white;
+		border: 10px;
+		padding: 15px 30px;
+		font-size: 16px;
+		border-radius: 50px;
+		cursor: pointer;
+		transition: 0.5s;
+		background-size: 300% 300%;
+		box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+		}
+		
+		.rainbow-button:hover {
+		 animation: rainbow 3s linear infinite;
+		 transform: scale(1.05);
+		 }
+		 @keyframes rainbow{
+		 0%{
+		 background-position: 50% 50%;
+		 }
+		 50%{
+		 background-position: 100% 50%;
+		 }
+		 100%{
+		 background-position: 50% 50%;
+		 }
+		 }
+		 </style>
+		 </head>
+		 <body>
+		  <button class="rainbow-button">Click Me</button>
+		  </body>
+		  </html>
+		
